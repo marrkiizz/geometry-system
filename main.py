@@ -1,13 +1,12 @@
-   from gui import GeometryApp
-   import tkinter as tk
+import tkinter as tk
+from gui import GeometryApp
 
 
-   def main():
-       root = tk.Tk()
-       app = GeometryApp(root)
-       root.mainloop()
+def main():
+    root = tk.Tk()
+    app = GeometryApp(root)
+    root.mainloop()
 
 
-   if __name__ == "__main__":
-       main()
-   
+if __name__ == "__main__":
+    main()
