@@ -1,0 +1,14 @@
+[
+    {
+        "type": "circle",
+        "parameters": {
+            "radius": 5
+        }
+    },
+    {
+        "type": "square",
+        "parameters": {
+            "side": 4
+        }
+    }
+]
