@@ -2,13 +2,21 @@
     {
         "type": "circle",
         "parameters": {
-            "radius": 5
+            "radius": 5.0
         }
     },
     {
         "type": "square",
         "parameters": {
-            "side": 4
+            "side": 4.0
+        }
+    },
+    {
+        "type": "triangle",
+        "parameters": {
+            "a": 3.0,
+            "b": 4.0,
+            "c": 5.0
         }
     }
 ]
