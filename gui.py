@@ -36,7 +36,7 @@ class GeometryApp:
             state="readonly"
         )
         choices.pack(fill="x", padx=10, pady=10)
-        choices.bind("<&lt;ComboboxSelected&gt;>", self.update_fields)
+        choices.bind("<<ComboboxSelected>>", self.update_fields)
 
         self.fields_frame = ttk.LabelFrame(self.root, text="2. Введите размеры")
         self.fields_frame.pack(fill="x", padx=16, pady=6)
